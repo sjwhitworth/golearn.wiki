@@ -33,3 +33,13 @@ Both [`FloatAttributes`](https://godoc.org/github.com/sjwhitworth/golearn/base#F
 ### Manipulation of CategoricalAttributes
 
 You can add values to a CategoricalAttribute using `Instances.SetAttrStr` with the appropriate column index. It's important to use this method after adding the CategoricalAttribute, otherwise printing the Instances may panic. You can also call `GetSysValFromString` on the Attribute itself, which appends a value if unrecognised. 
+
+## Support status
+<table>
+<tr>
+<td>Operating Systems</td><td>Mac OS X 10.8 <br /> Ubuntu 14.04</td></tr>
+<tr><td>Go version</td><td>1.2</td></tr>
+<tr><td>GoLearn version</td><td>0.1</td></tr>
+<tr><td>Support status</td><td>Current</td>
+<tr><td>Next revision</td><td>On version upgrade</td></tr>
+</table>
