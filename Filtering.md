@@ -32,3 +32,13 @@ filt.Run(inst)
 * `NewChiMergeFilter` is used to generate the filter. The second argument is the significance level (in this case 90%). Chi-Merge won't merge adjacent bins if the Chi-Merge statistic is outside of the confidence level indicated by this significance threshold.
 * `Build` computes the Chi-Merge bins
 * `Run` discretises a set of Instances in place. If a value is lower than or higher than the lowest or highest training value seen, it's assigned the lowest or highest bin.
+
+## Support status
+<table>
+<tr>
+<td>Operating Systems</td><td>Mac OS X 10.8 <br /> Ubuntu 14.04</td></tr>
+<tr><td>Go version</td><td>1.2</td></tr>
+<tr><td>GoLearn version</td><td>0.1</td></tr>
+<tr><td>Support status</td><td>Current</td>
+<tr><td>Next revision</td><td>On version upgrade</td></tr>
+</table>
