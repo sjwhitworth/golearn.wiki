@@ -11,7 +11,10 @@ This is the GoLearn Wiki (welcome!). GoLearn is a "batteries included" machine l
 [Filtering](Filtering) | 
 Classification ([KNN](KNN) | [Trees](Trees) | [liblinear](liblinear)) | [Regression](Regression)
 
+## Quick start
+* [Using CSV files](CSV)
+* [Dividing data into training and test sets](TrainTestSplit)
+* [Discretisation](Discretisation)
+
 ## Future 
 [Contributing](Contributing)
-
-**[EDF](EDF)**
