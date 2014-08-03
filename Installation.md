@@ -13,14 +13,6 @@ GoLearn uses [Gonum's BLAS wrapper](https://github.com/gonum/blas), which requir
 sudo apt-get install libopenblas-dev
 ```
 
-##### Installation on Mac OS X
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**This takes a very long time**
-
-A BLAS implementation can be installed via [Homebrew](http://brew.sh/). After installation, check that it's up-to-date via `
-brew update`. Next, issue `brew install liblas`.
-
-
 ##### Installation on OpenSUSE 13.1
 ```bash
 sudo zypper in blas-devel cblas-devel
