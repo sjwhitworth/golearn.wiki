@@ -31,6 +31,7 @@ On OpenSUSE 13.1, modify `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and m
 
 ### Installing liblinear on OpenSUSE 13.1 (64 bit)
 1. Visit [the liblinear site](http://www.csie.ntu.edu.tw/~cjlin/liblinear/) and download version 1.94. 
+ ([Direct link to the tar.gz version](http://www.csie.ntu.edu.tw/~cjlin/cgi-bin/liblinear.cgi?+http://www.csie.ntu.edu.tw/~cjlin/liblinear+zip))
 2. Extract the file, change into it, and type `make lib` to build the library
 3. Copy `liblinear.so.1` to `/usr/lib64`
 4. Copy `linear.h` to `/usr/include`
