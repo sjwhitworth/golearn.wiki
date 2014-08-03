@@ -21,6 +21,11 @@ A BLAS implementation can be installed via [Homebrew](http://brew.sh/). After in
 brew update`. Next, issue `brew install liblas`.
 
 
+##### Installation on OpenSUSE 13.1
+```bash
+sudo zypper in blas-devel cblas-devel
+```
+
 #### Completing the installation of Gonum's BLAS wrapper 
 
 After installing a BLAS implementation, type the following commands 
@@ -30,6 +35,15 @@ cd $GOPATH/src/github.com/gonum/blas
 go install ./...
 ```
 
+On OpenSUSE 13.1, modify `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and modify the line beginning `#cgo linux LDFLAGS:` to read `#cgo linux LDFLAGS: -lblas -lcblas`.
+
+### Installing liblinear on OpenSUSE 13.1 (64 bit)
+1. Visit [the liblinear site](http://www.csie.ntu.edu.tw/~cjlin/liblinear/) and download version 1.94. 
+2. Extract the file, change into it, and type `make lib` to build the library
+3. Copy `liblinear.so.1` to `/usr/lib64`
+4. Copy `linear.h` to `/usr/include`
+5. Create a symbolic link to `liblinear.so.1` in `/usr/lib64` using `ln -s /usr/lib64/liblinear.so /usr/lib64/liblinear.so.1`
+6. Run `ldconfig -v | grep linear` to check that the library is installed.
 
 ### Installing GoLearn's internal dependencies
 After installing go and the system dependencies, type 
@@ -40,7 +54,6 @@ go run make.go
 ```
 
 You'll then need to add `$GOPATH/src/github.com/sjwhitworth/golearn/ext/lib` to an appropriate variable. 
-
 
 #### Bash (Linux)
 Add the following to your `~/.bashrc` file:
