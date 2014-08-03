@@ -35,7 +35,7 @@ On OpenSUSE 13.1, modify `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and m
 2. Extract the file, change into it, and type `make lib` to build the library
 3. Copy `liblinear.so.1` to `/usr/lib64`
 4. Copy `linear.h` to `/usr/include`
-5. Create a symbolic link to `liblinear.so.1` in `/usr/lib64` using `ln -s /usr/lib64/liblinear.so /usr/lib64/liblinear.so.1`
+5. Create a symbolic link to `liblinear.so.1` in `/usr/lib64` using `ln -s /usr/lib64/liblinear.so.1 /usr/lib64/liblinear.so`
 6. Run `ldconfig -v | grep linear` to check that the library is installed.
 
 ### Installing GoLearn's internal dependencies
