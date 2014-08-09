@@ -1,6 +1,4 @@
-##Parsing CSV files
-
-Golearn's `base` package features a utility function ([`ParseCSVToInstances`](https://godoc.org/github.com/sjwhitworth/golearn/base#ParseCSVToInstances)) which is used for loading CSV files. 
+Golearn's `base` package includes a utility function ([`ParseCSVToInstances`](https://godoc.org/github.com/sjwhitworth/golearn/base#ParseCSVToInstances)) which is used for loading CSV files. 
 
 **Code excerpt: reading a CSV file.**
 ```go
