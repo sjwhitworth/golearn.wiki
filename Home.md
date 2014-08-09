@@ -20,6 +20,7 @@ Classification ([KNN](KNN) | [Trees](Trees) | [liblinear](liblinear)) | [Regress
 * [Reading CSV files](Parsing CSV files)
 * [Histogram binning](Filtering)
 * [Chi-Merge binning](Filtering)
+* [Setting the precision of a `FloatAttribute`](FloatAttribute precision)
 
 ## Future 
 [Contributing](Contributing)
