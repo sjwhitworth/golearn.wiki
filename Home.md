@@ -13,8 +13,13 @@ Classification ([KNN](KNN) | [Trees](Trees) | [liblinear](liblinear)) | [Regress
 
 ## Quick start
 * [Using CSV files](Parsing CSV files)
-* [Dividing data into training and test sets](TrainTestSplit)
-* [Discretisation](Discretisation)
+* [Dividing data into training and test sets](TrainTestSplit) (not written)
+
+## Code excerpts and examples
+* [Sorting data](Instances)
+* [Reading CSV files](Parsing CSV files)
+* [Histogram binning](Filtering)
+* [Chi-Merge binning](Filtering)
 
 ## Future 
 [Contributing](Contributing)
