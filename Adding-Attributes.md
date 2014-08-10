@@ -12,7 +12,8 @@ attrs[1].SetName("Class")
 newSpecs := make([]base.AttributeSpec, len(attrs))
 for i, a := range attrs {
     newSpecs[i] = newInst.AddAttribute(a)
-}```
+}
+```
 **Code excerpt: Adding two new Attributes to a blank `UpdatableDataGrid`**
 
 * Attributes can only be added to empty `UpdatableDataGrids` (i.e. before calling `Extend` to allocate memory). 
