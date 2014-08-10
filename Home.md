@@ -21,6 +21,7 @@ Classification ([KNN](KNN) | [Trees](Trees) | [liblinear](liblinear)) | [Regress
 * [Histogram binning](Filtering)
 * [Chi-Merge binning](Filtering)
 * [Setting the precision of a `FloatAttribute`](FloatAttribute precision)
+* [Adding an Attribute](Adding Attributes)
 
 ## Future 
 [Contributing](Contributing)
