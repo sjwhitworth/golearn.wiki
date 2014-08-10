@@ -22,7 +22,7 @@ Classification ([KNN](KNN) | [Trees](Trees) | [liblinear](liblinear)) | [Regress
 * [Chi-Merge binning](Filtering)
 * [Setting the precision of a `FloatAttribute`](FloatAttribute precision)
 * [Adding an Attribute](Adding Attributes)
-* [Retrieving Attribute values)(Attribute Specifications)
+* [Retrieving Attribute values](Attribute Specifications)
 
 ## Future 
 [Contributing](Contributing)
