@@ -26,3 +26,15 @@ Classification ([KNN](KNN) | [Trees](Trees) | [liblinear](liblinear)) | [Regress
 
 ## Future 
 [Contributing](Contributing)
+### The wish-list
+* Expectation maximisation
+* Native guided tree structures
+* Support for time series processing
+* Support for disk-backed `DenseInstances`
+* SoftMax neural networks
+* Deep-learning primitives (recursive neural networks)
+* Recurrent neural networks
+* Image manipulation
+* Relational and pointer Attributes
+* Support for sparse binary spaces
+* Support for arbitrary insertion and deletion of Attributes
