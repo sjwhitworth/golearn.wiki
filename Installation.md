@@ -27,6 +27,8 @@ cd $GOPATH/src/github.com/gonum/blas
 go install ./...
 ```
 
+On Ubuntu 14.04, modify `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and modify the line beginning `#cgo linux LDFLAGS:` to read `#cgo linux LDFLAGS: -L/usr/lib -lopenblas`. /usr/lib should be the path to the openblas library. If not, use `dpkg -L libopenblas-dev` to find the path
+
 On OpenSUSE 13.1, modify `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and modify the line beginning `#cgo linux LDFLAGS:` to read `#cgo linux LDFLAGS: -lblas -lcblas`.
 
 ### Installing liblinear on OpenSUSE 13.1 (64 bit)
