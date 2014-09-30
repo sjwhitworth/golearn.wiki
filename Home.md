@@ -23,6 +23,7 @@ Classification ([KNN](KNN) | [Trees](Trees) | [liblinear](liblinear)) | [Regress
 * [Setting the precision of a `FloatAttribute`](FloatAttribute precision)
 * [Adding an Attribute](Adding Attributes)
 * [Retrieving Attribute values](Attribute Specifications)
+* [Implementing a custom `DataGrid`](Custom DataGrids)
 
 ## Future 
 [Contributing](Contributing)
