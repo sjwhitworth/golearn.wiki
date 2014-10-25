@@ -42,7 +42,7 @@ go get -t -u -v github.com/sjwhitworth/golearn
 Run the following to complete installation.
 ```bash
 cd $GOPATH/src/github.com/sjwhitworth/golearn
-go get ./...
+go get -t -u -v ./...
 ```
 
 ## Common problems
