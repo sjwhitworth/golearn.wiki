@@ -3,7 +3,8 @@ GoLearn is a Go library that's relatively standard apart from a few optional C d
 ## Installation
 
 ### System dependencies
-GoLearn uses [Gonum's BLAS wrapper](https://github.com/gonum/blas), which requires OpenBLAS or similar to be installed. 
+* You'll need to have a compatable compiler installed (to check, run `g++` in your terminal.)
+* GoLearn uses [Gonum's BLAS wrapper](https://github.com/gonum/blas), which requires OpenBLAS or similar to be installed. 
 
 #### Installing a BLAS implementation
 
@@ -31,52 +32,11 @@ On Ubuntu 14.04, modify `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and mo
 
 On OpenSUSE 13.1, modify `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and modify the line beginning `#cgo linux LDFLAGS:` to read `#cgo linux LDFLAGS: -lblas -lcblas`.
 
-### Installing liblinear on OpenSUSE 13.1 (64 bit)
-1. Visit [the liblinear site](http://www.csie.ntu.edu.tw/~cjlin/liblinear/) and download version 1.94. 
- ([Direct link to the zip version](http://www.csie.ntu.edu.tw/~cjlin/cgi-bin/liblinear.cgi?+http://www.csie.ntu.edu.tw/~cjlin/liblinear+zip))
-2. Extract the file, change into it, and type `make lib` to build the library
-3. Copy `liblinear.so.1` to `/usr/lib64`
-4. Copy `linear.h` to `/usr/include`
-5. Create a symbolic link to `liblinear.so.1` in `/usr/lib64` using `ln -s /usr/lib64/liblinear.so.1 /usr/lib64/liblinear.so`
-6. Run `ldconfig -v | grep linear` to check that the library is installed.
-
-### Installing liblinear on Ubuntu 14.04 (64 bit)
-```bash
-cd /tmp
-wget http://www.csie.ntu.edu.tw/~cjlin/liblinear/oldfiles/liblinear-1.94.tar.gz
-tar xf liblinear-1.94.tar.gz
-cd liblinear-1.94 
-make lib
-sudo install -vm644 linear.h /usr/include 
-sudo install -vm755 liblinear.so.1 /usr/lib 
-sudo ln -sfv liblinear.so.1 /usr/lib/liblinear.so
-```
-
 ### Installing GoLearn's internal dependencies
 After installing go and the system dependencies, type 
 ```bash
 go get -t -u -v github.com/sjwhitworth/golearn
-cd $GOPATH/src/github.com/sjwhitworth/golearn/ext
-go run make.go
 ```
-
-You'll then need to add `$GOPATH/src/github.com/sjwhitworth/golearn/ext/lib` to an appropriate variable. 
-
-#### Bash (Linux)
-Add the following to your `~/.bashrc` file:
-```bash
-export LD_LIBRARY_PATH=$GOPATH/src/github.com/sjwhitworth/golearn/ext/lib:$LD_LIBRARY_PATH
-```
-
-Make sure to run `source ~/.bashrc` or restart the `bash` shell before continuing.
-
-#### Bash (Mac OS X)
-Add the following to your `~/.bashrc` file:
-```bash
-export DYLD_LIBRARY_PATH=$GOPATH/src/github.com/sjwhitworth/golearn/ext/lib:$DYLD_LIBRARY_PATH
-```
-
-Make sure to run `source ~/.bashrc` or restart the `bash` shell before continuing.
 
 ### Completing the installation
 Run the following to complete installation.
