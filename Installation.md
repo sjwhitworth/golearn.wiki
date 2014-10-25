@@ -102,7 +102,7 @@ On Linux and Mac OS X, you can verify that Go is installed correctly via your te
 <tr>
 <td>Operating Systems</td><td>Mac OS X 10.8 <br /> Ubuntu 14.04 <br /> OpenSUSE 13.1</td></tr>
 <tr><td>Go version</td><td>1.2</td></tr>
-<tr><td>GoLearn version</td><td>0.1</td></tr>
+<tr><td>GoLearn version</td><td>Current</td></tr>
 <tr><td>Support status</td><td>Current</td>
 <tr><td>Next revision</td><td>On version upgrade</td></tr>
 </table>
