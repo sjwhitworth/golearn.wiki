@@ -19,6 +19,9 @@ sudo apt-get install libopenblas-dev
 sudo zypper in blas-devel cblas-devel
 ```
 
+##### Installation on OSX 10.9+
+```brew install homebrew/science/openblas```
+
 #### Completing the installation of Gonum's BLAS wrapper 
 
 After installing a BLAS implementation, type the following commands 
