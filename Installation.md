@@ -35,7 +35,7 @@ On Ubuntu 14.04, modify `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and mo
 
 On OpenSUSE 13.1, modify `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and modify the line beginning `#cgo linux LDFLAGS:` to read `#cgo linux LDFLAGS: -lblas -lcblas`.
 
-On OSX modify, modify `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and modify the line beginning `#cgo darwin LDFLAGS:` to include your brew install response path AND the Accelerate packages 
+On OSX 10.9+ modify, `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and modify the lines beginning `#cgo darwin LDFLAGS:` to include your brew install response path AND the Accelerate packages 
 ```
 #cgo darwin LDFLAGS: -DYA_BLAS -DYA_LAPACK -DYA_BLASMULT -framework Accelerate
 #cgo darwin LDFLAGS: -L/usr/local/opt/openblas/lib -lopenblas
