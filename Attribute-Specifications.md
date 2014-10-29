@@ -34,7 +34,7 @@ func main() {
 }
 ```
 
-For convenience, `base` also provides [`ResolveSomeAttributes`](https://godoc.org/github.com/sjwhitworth/golearn/base#ResolveAttributes), which retrieves a slice of `AttributeSpecs` for the attributes specified.
+For convenience, `base` also provides [`ResolveAttributes`](https://godoc.org/github.com/sjwhitworth/golearn/base#ResolveAttributes), which retrieves a slice of `AttributeSpecs` for the attributes specified.
 
 **Code excerpt: resolving the specifications of all non-class Attributes**
 ```go
