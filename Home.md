@@ -7,7 +7,7 @@ This is the GoLearn Wiki (welcome!). GoLearn is a "batteries included" machine l
 
 
 [Installation](Installation) |
-[Loading data](Instances) | 
+[Loading data](Instances) [Warning: outdated] | 
 [Filtering](Filtering) | 
 Classification ([KNN](KNN) | [Trees](Trees) | [liblinear](liblinear)) | [Regression](Regression)
 
