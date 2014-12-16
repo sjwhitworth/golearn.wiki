@@ -4,44 +4,7 @@ GoLearn is a Go library that's relatively standard apart from a few optional C d
 
 ### System dependencies
 * You'll need to have a compatable compiler installed (to check, run `g++` in your terminal.)
-* GoLearn uses [Gonum's BLAS wrapper](https://github.com/gonum/blas), which requires OpenBLAS or similar to be installed. 
-
-#### Installing a BLAS implementation
-
-##### Installing OpenBLAS on Ubuntu
-
-```bash
-sudo apt-get install libopenblas-dev
-```
-
-##### Installation on OpenSUSE 13.1
-```bash
-sudo zypper in blas-devel cblas-devel
-```
-
-##### Installation on OSX 10.9+
-```brew install homebrew/science/openblas```
-
-#### Completing the installation of Gonum's BLAS wrapper 
-
-After installing a BLAS implementation, type the following commands 
-```bash
-go get github.com/gonum/blas
-cd $GOPATH/src/github.com/gonum/blas
-go install ./...
-```
-
-If go install fails on OSX 10.9+, try the following instead `CGO_LDFLAGS="-framework Accelerate" go install ./...`.
-
-On Ubuntu 14.04, modify `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and modify the line beginning `#cgo linux LDFLAGS:` to read `#cgo linux LDFLAGS: -L/usr/lib -lopenblas`. /usr/lib should be the path to the openblas library. If not, use `dpkg -L libopenblas-dev` to find the path
-
-On OpenSUSE 13.1, modify `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and modify the line beginning `#cgo linux LDFLAGS:` to read `#cgo linux LDFLAGS: -lblas -lcblas`.
-
-On OSX 10.9+ modify, `$GOPATH/src/github.com/gonum/blas/cblas/blas.go` and modify the lines beginning `#cgo darwin LDFLAGS:` to include your brew install response path AND the Accelerate packages 
-```
-#cgo darwin LDFLAGS: -DYA_BLAS -DYA_LAPACK -DYA_BLASMULT -framework Accelerate
-#cgo darwin LDFLAGS: -L/usr/local/opt/openblas/lib -lopenblas
-```
+* GoLearn uses [Gonum's BLAS wrapper](https://github.com/gonum/blas), which requires OpenBLAS or similar to be installed. Follow these [installation instructions](https://github.com/gonum/blas#installation), which are os-specific and may require you to install a C library.
 
 ### Installing GoLearn's internal dependencies
 After installing go and the system dependencies, type 
