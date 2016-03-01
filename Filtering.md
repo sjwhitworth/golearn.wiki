@@ -4,10 +4,11 @@ Golearn supports discretisation of `FloatAttributes` to `CategoricalAttributes` 
 **Code excerpt: Histogram binning**
 ````go
 inst, _ := base.ParseCSVToInstances("../examples/datasets/iris_headers.csv", true)
+binAttr := inst.AllAttributes()[0]
 filt := NewBinningFilter(inst, 10)
-filt.AddAttribute(inst1.GetAttr(0))
-filt.Build()
-filt.Run(inst1)
+filt.AddAttribute(binAttr)
+filt.Train()
+instf := base.NewLazilyFilteredInstances(inst, filt)
 ````
 * `NewBinningFilter` creates the filter, using the structure and data from the given training Instances. The second parameter controls the number of bins used for each Attribute.
 * Each FloatAttribute must be added using `AddAttribute`. All of the FloatAttributes can be added at once using the `AddAllNumericAttributes` function.
@@ -25,8 +26,8 @@ attrs[0] = 0
 inst.Sort(base.Ascending, attrs)
 filt := NewChiMergeFilter(inst, 0.90)
 filt.AddAttribute(inst.GetAttr(0))
-filt.Build()
-filt.Run(inst)
+filt.Train()
+instf := base.NewLazilyFilteredInstances(inst, filt)
 ````
 * Instances must be sorted by the Attribute used for ChiMerge before Build() is called. This effectively limits ChiMerge to operating on one Attribute at a time. This is a bug. Use multiple ChiMerge filters if further discretisation is needed. 
 * `NewChiMergeFilter` is used to generate the filter. The second argument is the significance level (in this case 90%). Chi-Merge won't merge adjacent bins if the Chi-Merge statistic is outside of the confidence level indicated by this significance threshold.
