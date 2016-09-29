@@ -1,9 +1,9 @@
-GoLearn is a Go library that's relatively standard apart from a few optional C dependencies. To install it, [you'll need to install Go 1.2 or later first](http://golang.org/doc/install). 
+GoLearn is a Go library that's relatively standard apart from a few optional C dependencies. To install it, [you'll need to install Go 1.4 or later first](http://golang.org/doc/install). 
 
 ## Installation
 
 ### System dependencies
-* You'll need to have a compatable compiler installed (to check, run `g++` in your terminal.)
+* You'll need to have a compatible compiler installed (to check, run `g++` in your terminal.)
 * GoLearn uses [Gonum's BLAS wrapper](https://github.com/gonum/blas), which requires OpenBLAS or similar to be installed. Follow these [installation instructions](https://github.com/gonum/blas#installation), which are os-specific and may require you to install a C library.
 
 ### Installing GoLearn's internal dependencies
