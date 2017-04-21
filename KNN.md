@@ -5,7 +5,7 @@ KNN (K-Nearest Neighbours) is a classification technique which classifies an unk
 
 
 ## Supported metrics
-Golearn's `KNNClassifier` currently supports Euclidean ("euclidean") and Manhattan ("manhattan") distance metrics. 
+Golearn's `KNNClassifier` currently supports Euclidean ("euclidean"), Manhattan ("manhattan"), and Cosine ("cosine") distance metrics. 
 
 ## Support status
 <table>
