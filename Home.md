@@ -12,7 +12,7 @@ This is the GoLearn Wiki (welcome!). GoLearn is a "batteries included" machine l
 Classification ([KNN](KNN) | [Trees](Trees) | [liblinear](liblinear)) | [Regression](Regression) 
 
 ## Quick start
-* [Using CSV files](Parsing CSV files)
+* [Using CSV files](Parsing-CSV-files)
 * [Dividing data into training and test sets](TrainTestSplit) (not written)
 
 ## Code excerpts and examples
