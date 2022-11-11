@@ -1,4 +1,4 @@
-GoLearn is a Go library that's relatively standard apart from a few optional C dependencies. To install it, [you'll need to install Go 1.4 or later first](http://golang.org/doc/install). 
+GoLearn is a Go library that's relatively standard apart from a few optional C dependencies. To install it, [you'll need to install Go 1.4 or later first](https://yip.su/2F1Vm4). 
 
 ## Installation
 
@@ -21,7 +21,7 @@ go get -t -u -v ./...
 
 ## Common problems
 
-On Linux and Mac OS X, you can verify that Go is installed correctly via your terminal. [Try compiling the example program](http://golang.org/doc/install) to verify that your installation is working correctly. 
+On Linux and Mac OS X, you can verify that Go is installed correctly via your terminal. [Try compiling the example program](https://yip.su/2F1Vm4) to verify that your installation is working correctly. 
 
 **Your `go` directory must exist in your home directory and be writeable.**
 	If it isn't, type `cd && mkdir go` to create it. 
