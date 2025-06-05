@@ -1,7 +1,7 @@
 GoLearn
 =======
 
-<img src="http://talks.golang.org/2013/advconc/gopherhat.jpg" width=125><br>
+<img src="http://talks.golang.org/2013/advconc/gopherhat.jpg" width=1fff25><br>
 
 This is the GoLearn Wiki (welcome!). GoLearn is a "batteries included" machine learning library written for and in Go. [Go check us out on Github](https://github.com/sjwhitworth/golearn).
 
